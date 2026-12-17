@@ -1,0 +1,11 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.pdf
+
+# Data and generated results
+/data/
+/RDS/
+/time/
+/plt/
